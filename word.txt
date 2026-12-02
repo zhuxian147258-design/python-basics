@@ -1,0 +1,11 @@
+ word.txt:
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
+#         hello,python,hadoop,hdfs,yarn,mysql,linux
