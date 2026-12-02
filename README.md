@@ -7,6 +7,7 @@ Python 入门阶段的语法与作业练习：流程控制、函数、文件读�
 ## 目录结构
 
 ```
+├── .git/
 ├── .gitignore
 ├── 7.1.py
 ├── 7.2.py
@@ -21,6 +22,7 @@ Python 入门阶段的语法与作业练习：流程控制、函数、文件读�
 ├── day2作业.py
 ├── day3作业.py
 ├── main.py
+├── README.md
 ├── word
 ├── word.txt
 ├── 爬虫.py
